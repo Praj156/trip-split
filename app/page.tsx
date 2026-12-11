@@ -31,10 +31,12 @@ export default async function HomePage() {
         <nav className="max-w-6xl mx-auto px-4 sm:px-6 h-[4.5rem] flex items-center justify-between gap-4" aria-label="Main">
           <Logo />
           <div className="flex items-center gap-1 sm:gap-2">
-            <Link href="/sign-in" className="h-10 inline-flex items-center px-3 sm:px-4 rounded-full text-[0.9375rem] font-semibold text-navy hover:bg-sky">
+            {/* Phones: outlined button; larger screens: plain link next to "Create a trip". */}
+            <Link href="/sign-in" className="h-10 inline-flex items-center px-4 rounded-full whitespace-nowrap border border-line-2 sm:border-transparent text-[0.9375rem] font-semibold text-navy hover:bg-sky">
               Sign in
             </Link>
-            <Link href="/sign-up" className="h-10 inline-flex items-center px-4 sm:px-5 rounded-full bg-navy text-white text-[0.9375rem] font-bold hover:bg-navy-2">
+            {/* Hidden on phones: the hero's "Plan a trip" button sits right below and goes to the same place. */}
+            <Link href="/sign-up" className="hidden sm:inline-flex h-10 items-center px-5 rounded-full whitespace-nowrap bg-navy text-white text-[0.9375rem] font-bold hover:bg-navy-2">
               Create a trip
             </Link>
           </div>
