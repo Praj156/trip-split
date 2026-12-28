@@ -39,10 +39,9 @@ export default async function MemberPage({ params }: { params: Promise<{ token: 
             <div className="relative overflow-hidden rounded-[24px] bg-navy text-white px-5 sm:px-7 py-6">
               <p className="text-[0.9375rem] text-[#bfe9e5] break-words">{trip.name}</p>
               <h1 className="font-display text-[1.875rem] sm:text-[2.25rem] font-extrabold leading-tight break-words">Hi {me.name}</h1>
-              <p className="text-[0.9375rem] text-[#d7e2ec] mt-1.5 max-w-prose">
-                {active
-                  ? 'Add everything you paid for and choose which members shared each cost. Once everyone has added theirs, the trip organiser will share the final settlement with the group.'
-                  : 'This trip is completed, so expenses are locked. The trip organiser will share the final settlement with the group.'}
+              <p className="text-base text-white mt-1.5">{active ? 'Add everything you paid for.' : 'This trip is completed.'}</p>
+              <p className="text-[0.8125rem] text-[#bfe9e5] mt-0.5">
+                {active ? 'The organiser will share the final split once everyone’s done.' : 'The organiser will share the final split.'}
               </p>
             </div>
 
