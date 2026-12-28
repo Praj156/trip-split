@@ -33,7 +33,7 @@ export default async function MemberPage({ params }: { params: Promise<{ token: 
 
       <main className="grow">
         {/* Members only add their own expenses. The group settlement is not shown here:
-            the trip organiser shares it (WhatsApp or PDF) once everyone has added theirs. */}
+            the trip admin shares it (WhatsApp or PDF) once everyone has added theirs. */}
         <div className="max-w-2xl mx-auto px-4 sm:px-6 pt-5 pb-8">
           <div className="space-y-4 min-w-0">
             <div className="relative overflow-hidden rounded-[24px] bg-navy text-white px-5 sm:px-7 py-6">
@@ -41,7 +41,7 @@ export default async function MemberPage({ params }: { params: Promise<{ token: 
               <h1 className="font-display text-[1.875rem] sm:text-[2.25rem] font-extrabold leading-tight break-words">Hi {me.name}</h1>
               <p className="text-base text-white mt-1.5">{active ? 'Add everything you paid for.' : 'This trip is completed.'}</p>
               <p className="text-[0.8125rem] text-[#bfe9e5] mt-0.5">
-                {active ? 'The organiser will share the final split once everyone’s done.' : 'The organiser will share the final split.'}
+                {active ? 'The trip admin will share the final split once everyone’s done.' : 'The trip admin will share the final split.'}
               </p>
             </div>
 

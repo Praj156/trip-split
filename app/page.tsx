@@ -76,7 +76,7 @@ export default async function HomePage() {
         <div className="max-w-6xl mx-auto px-4 sm:px-6 py-8 flex flex-col md:flex-row md:items-center justify-between gap-5">
           <div>
             <p className="font-display text-2xl font-bold text-white">Back from a trip? Settle it tonight.</p>
-            <p className="mt-1 text-[0.9375rem]">Only the organiser needs an account. © {new Date().getFullYear()} TripSplit</p>
+            <p className="mt-1 text-[0.9375rem]">Only the trip admin needs an account. © {new Date().getFullYear()} TripSplit</p>
           </div>
           <Link href="/sign-up" className="self-start md:self-auto h-12 inline-flex items-center px-6 rounded-full bg-peach text-navy font-bold hover:bg-sunset">
             Create your first trip

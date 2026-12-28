@@ -190,7 +190,7 @@ export interface Step {
 }
 
 const STEPS: Step[] = [
-  { title: 'Start a trip', short: 'Start', body: 'Give it a name, the dates and the currency you’ll pay in. Only you, the organiser, need an account.', panel: 'bg-[#e3ebf3]', dot: 'bg-navy', snippet: <StartTripSnippet /> },
+  { title: 'Start a trip', short: 'Start', body: 'Give it a name, the dates and the currency you’ll pay in. Only you, the trip admin, need an account.', panel: 'bg-[#e3ebf3]', dot: 'bg-navy', snippet: <StartTripSnippet /> },
   { title: 'Add members', short: 'Members', body: 'Add everyone on the trip. A member can be one person or a whole family. Each gets a private link to add their own expenses, with no account needed.', panel: 'bg-sunset-soft', dot: 'bg-sunset', snippet: <MembersSnippet /> },
   { title: 'Add expenses', short: 'Expenses', body: 'Whoever paid adds what it was and how much, along the way or at the end. You can add expenses for anyone too.', panel: 'bg-teal-soft', dot: 'bg-teal-mid', snippet: <AddExpenseSnippet /> },
   { title: 'Choose who shares it', short: 'Share', body: 'Tick who each expense was for. Skipped the kayaks? Leave that member off and the shares adjust.', panel: 'bg-sunset-soft', dot: 'bg-sunset', snippet: <ShareSnippet /> },

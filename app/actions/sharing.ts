@@ -44,7 +44,7 @@ async function resolve(mode: EditorMode): Promise<Context | string> {
   }
   if (mode?.kind === 'member') {
     const member = await getMemberByToken(mode.token);
-    if (!member) return 'This link is no longer valid. Ask the trip organiser for a new one.';
+    if (!member) return 'This link is no longer valid. Ask the trip admin for a new one.';
     if (member.trip.status !== 'active') return 'This trip has been marked as completed, so expenses can no longer be changed.';
     const members = await db.member.findMany({ where: { tripId: member.tripId }, select: { id: true } });
     return {

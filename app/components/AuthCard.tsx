@@ -33,7 +33,7 @@ export function AuthCard({
           <circle cx="300" cy="120" r="10" fill="#7fd6cf" />
           <circle cx="470" cy="72" r="10" fill="#ff9b5c" />
         </svg>
-        <p className="relative z-10 text-sm text-[#d7e2ec]">Only the organiser needs an account. Members just open their link.</p>
+        <p className="relative z-10 text-sm text-[#d7e2ec]">Only the trip admin needs an account. Members just open their link.</p>
       </aside>
 
       <div className="flex-1 flex flex-col min-w-0">
